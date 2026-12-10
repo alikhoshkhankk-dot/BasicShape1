@@ -3,6 +3,7 @@
 #include <cmath>
 #include <stdexcept>
 
+// Constructor for the Rectangle class. Initializes length, width, and name, and calculates the area.
 Rectangle::Rectangle(double l, double w,
     const std::string& n)
     : BasicShape(n), length(l), width(w)
@@ -14,6 +15,7 @@ Rectangle::Rectangle(double l, double w,
             "Length and width must be positive.");
     }
 
+	// Calculate the area after initializing length and width.
     double newArea = l * w;
 
     if (!std::isfinite(newArea))
@@ -40,7 +42,7 @@ void Rectangle::setLength(double l)
     {
         throw std::invalid_argument("Length must be positive.");
     }
-
+	// Calculate the new area before changing the length to ensure it remains valid.
     double newArea = l * width;
 
     if (!std::isfinite(newArea))
