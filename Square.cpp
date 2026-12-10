@@ -18,6 +18,8 @@ double Square::getSide() const
     return side;
 }
 
+// Set the side of the square and update length, width, and area accordingly.
+
 void Square::setSide(double s)
 {
     if (!std::isfinite(s) || s <= 0)
@@ -47,6 +49,8 @@ void Square::setSide(double s)
     Rectangle::setWidth(s);
 
     side = s;
+
+	// Calculate the new area after changing the dimensions.
 }
 
 void Square::setLength(double l)
