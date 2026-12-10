@@ -10,6 +10,8 @@
 
 using namespace std;
 
+// Function to display the name and area of each shape in the array.
+
 void showShapes(BasicShape* shapes[], int size)
 {
     cout << "\n===== ALL SHAPES =====\n";
@@ -25,6 +27,8 @@ void showShapes(BasicShape* shapes[], int size)
 }
 
 int main()
+
+// Main function to test the BasicShape, Circle, Rectangle, and Square classes.
 {
     try
     {
